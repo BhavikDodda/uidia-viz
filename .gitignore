@@ -1,0 +1,17 @@
+# Ignore all CSVs by default
+*.csv
+
+# But keep pincode CSVs (needed for dashboard)
+!pincode*.csv
+!**/pincode*.csv
+!India Pincode Locations_data.csv
+
+# Common Python ignores
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/
